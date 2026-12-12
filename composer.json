@@ -16,7 +16,8 @@
     "require-dev": {
         "laravel/boost": "^2.1",
         "skylence/laravel-model-inspector-mcp": "^1.3",
-        "skylence/laravel-telescope-mcp": "^1.5"
+        "skylence/laravel-telescope-mcp": "^1.5",
+        "skylence/laravel-optimize-mcp": "^1.1"
     },
     "minimum-stability": "dev",
     "prefer-stable": true
