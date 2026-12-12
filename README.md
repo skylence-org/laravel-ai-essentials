@@ -14,12 +14,8 @@ composer require skylence/ai-essentials
 |---------|-------------|
 | [laravel/ai](https://github.com/laravel/ai) | Laravel AI SDK — text generation, tool-calling agents, embeddings |
 | [laravel/boost](https://github.com/laravel/boost) | MCP server helping AI agents discover and interact with your Laravel app |
-| [nunomaduro/pao](https://github.com/nunomaduro/pao) | Agent-optimized output for PHPUnit, Pest, Paratest, PHPStan, Rector, and Laravel Artisan |
 | [skylence/laravel-model-inspector-mcp](https://github.com/skylence-be/laravel-model-inspector-mcp) | MCP server for Eloquent model inspection |
-| [skylence/laravel-optimize-mcp](https://github.com/skylence-be/laravel-optimize-mcp) | MCP server for Laravel optimization insights |
 | [skylence/laravel-telescope-mcp](https://github.com/skylence-be/laravel-telescope-mcp) | MCP server for Laravel Telescope data |
-
-Zero config. Install and all tools automatically optimize their output when an AI agent is detected.
 
 ## MCP Server Setup
 
@@ -88,22 +84,6 @@ php artisan model-inspector:install
 ```
 
 Using Laravel Sail? Replace `php` with `./vendor/bin/sail`.
-
-### Optimize MCP
-
-Analyzes your Laravel config, structure, and database for performance and security insights.
-
-**Install the package:**
-
-```bash
-composer require skylence/laravel-optimize-mcp --dev
-```
-
-**Run the installer** (auto-detects your editor, optionally configures HTTP access for staging/production):
-
-```bash
-php artisan optimize-mcp:install
-```
 
 ### Telescope MCP
 
